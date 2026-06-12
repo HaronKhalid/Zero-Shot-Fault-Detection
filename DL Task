@@ -1,0 +1,13 @@
+TASK: Zero-Shot Fault Detection Across Unseen Industrial Domains
+─────────────────────────────
+
+Train a deep neural network on vibration and acoustic sensor data from 4 machine types (pumps, fans, valves, sliders). At test time, your model must detect anomalies in a 5th machine type it has never seen — no labeled or unlabeled target domain samples are provided at training time.
+
+Your solution must address:
+• Domain-agnostic representation learning
+• Anomaly scoring without target domain priors
+• Architecture justification and ablation study
+• Performance degradation analysis as domain gap increases
+
+Dataset: MIMII Dataset — https://zenodo.org/record/3384388
+         ToyADMOS — https://zenodo.org/record/3351307
